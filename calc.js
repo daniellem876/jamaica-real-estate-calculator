@@ -46,29 +46,47 @@ function calcMortgage() {
 function calcClosing() {
   if (!$("c-results")) return;
   const price = num("c-price"), side = $("c-side").value;
-  const attorney = price * num("c-attorney") / 100 * 1.15;
+  const GCT = 0.165; // GCT applied to professional fees
+  const attorneyFee = price * num("c-attorney") / 100;
   const deposit = price * num("c-deposit") / 100;
-  const stamp = price >= 500000 ? 2500 : 50;
-  const registration = price * 0.0025;
+  const stamp = 2500;                 // half of flat J$5,000 stamp duty
+  const registration = price * 0.0025; // half of 0.5% registration fee
+  const agreement = price * 0.002;     // half of agreement for sale cost
+  const possession = 7500;             // half of letter of possession
+  const shared = [
+    ["Stamp duty (your half)", stamp],
+    ["Registration fee, 0.25% (your half)", registration],
+    ["Agreement for sale, 0.20% (your half)", agreement],
+    ["GCT on agreement for sale", agreement * GCT],
+    ["Letter of possession (your half)", possession],
+    ["Attorney's fees", attorneyFee],
+    ["GCT on attorney's fees", attorneyFee * GCT],
+  ];
   if (side === "buyer") {
-    const total = stamp + registration + attorney;
+    const surveyor = num("c-surveyor");
+    const items = [...shared,
+      ["Surveyor's fee", surveyor],
+      ["GCT on surveyor's fee", surveyor * GCT],
+    ];
+    const total = items.reduce((sum, [, v]) => sum + v, 0);
     rows($("c-results"), [
-      ["Stamp duty (your half)", fmt(stamp)],
-      ["Registration fee (your half)", fmt(registration)],
-      ["Attorney fee incl. GCT", fmt(attorney)],
-      ["Total closing costs", fmt(total), true],
+      ...items.map(([k, v]) => [k, fmt(v)]),
+      [`Total purchaser's costs (${pct(price ? total / price * 100 : 0)} of price)`, fmt(total), true],
       ["Deposit", fmt(deposit)],
-      ["Cash needed (deposit + closing)", fmt(deposit + total), true],
+      ["Cash needed (deposit + costs)", fmt(deposit + total), true],
     ]);
   } else {
-    const transfer = price * 0.02;
-    const total = transfer + stamp + registration + attorney;
+    const commission = price * num("c-commission") / 100;
+    const items = [
+      ["Transfer tax (2%)", price * 0.02],
+      ...shared,
+      ["Real estate commission", commission],
+      ["GCT on commission", commission * GCT],
+    ];
+    const total = items.reduce((sum, [, v]) => sum + v, 0);
     rows($("c-results"), [
-      ["Transfer tax (2%)", fmt(transfer)],
-      ["Stamp duty (your half)", fmt(stamp)],
-      ["Registration fee (your half)", fmt(registration)],
-      ["Attorney fee incl. GCT", fmt(attorney)],
-      ["Total closing costs", fmt(total), true],
+      ...items.map(([k, v]) => [k, fmt(v)]),
+      [`Total vendor's costs (${pct(price ? total / price * 100 : 0)} of price)`, fmt(total), true],
       ["Net proceeds before mortgage payoff", fmt(price - total), true],
     ]);
   }

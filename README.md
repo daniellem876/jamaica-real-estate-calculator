@@ -7,7 +7,7 @@ A simple, free calculator for buying, selling, and renting property in Jamaica.
 ## What it does
 
 - **Mortgage + NHT** — monthly payment for a bank loan blended with a National Housing Trust loan, using NHT's income-band interest rates (0–5% by weekly gross income), with a USD conversion for diaspora buyers.
-- **Closing costs** — buyer and seller breakdowns using Jamaica's standard costs: 2% transfer tax (seller), flat J$5,000 stamp duty shared equally, National Land Agency registration at 0.5% shared equally, and attorney fees plus 15% GCT.
+- **Closing costs** — full vendor's (~11.8% of price) and purchaser's (~3.98% before mortgage fees) breakdowns: transfer tax, stamp duty, registration, agreement for sale, letter of possession, attorney's fees, real estate commission, and surveyor's fee, each plus GCT where it applies. Based on the NewLocay Jamaica fee breakdown.
 - **Affordability** — max property price from income, existing debts, deposit, rate, and term.
 - **Rental yield** — gross and net yield plus monthly cash flow after a mortgage payment.
 
