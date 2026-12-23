@@ -49,3 +49,6 @@ input:focus, select:focus { outline: none; border-color: var(--green); box-shado
 .about li { margin: 5px 0; }
 .about b { font-weight: 650; color: var(--ink); }
 footer { color: #918aa8; font-size: 13px; margin-top: 36px; line-height: 1.6; border-top: 1px solid var(--line); padding-top: 18px; }
+.hero .realtor { margin-top: 14px; font-size: 15px; color: rgba(255,255,255,.85); }
+.hero .realtor a { color: #fff; font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
+.hero .realtor a:hover { color: #e9d5ff; }
