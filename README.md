@@ -15,4 +15,4 @@ A simple, free calculator for buying, selling, and renting property in Jamaica.
 
 Estimates only — not financial or legal advice. Interest rates, NHT limits, and fees change; confirm figures with your lender, NHT, and attorney before buying or selling.
 
-Built as a single static page (no build step, no dependencies) and hosted free on GitHub Pages.
+Built as static pages — a landing page linking to one page per calculator (no build step, no dependencies) and hosted free on GitHub Pages.

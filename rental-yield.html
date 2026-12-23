@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rental Yield — Jamaica Real Estate Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">&larr; All calculators</a>
+  <h1>Rental Yield</h1>
+  <p class="sub">What a property earns as a rental, before and after expenses.</p>
+  <div class="card">
+    <div class="grid">
+      <div><label>Purchase price (J$)</label><input id="r-price" type="number" value="20000000" min="0"></div>
+      <div><label>Monthly rent (J$)</label><input id="r-rent" type="number" value="150000" min="0"></div>
+      <div><label>Monthly expenses — strata, tax, insurance, upkeep (J$)</label><input id="r-expenses" type="number" value="25000" min="0"></div>
+      <div><label>Vacancy (% of the year empty)</label><input id="r-vacancy" type="number" value="5" min="0" max="100"></div>
+      <div><label>Monthly mortgage payment, if financed (J$)</label><input id="r-mortgage" type="number" value="0" min="0"></div>
+    </div>
+    <div class="results" id="r-results"></div>
+    <p class="note">Gross yield is annual rent divided by price. Net yield subtracts expenses and vacancy. Cash flow subtracts the mortgage payment as well.</p>
+  </div>
+  <footer>Estimates only — not financial or legal advice.</footer>
+</div>
+<script src="calc.js"></script>
+</body>
+</html>
