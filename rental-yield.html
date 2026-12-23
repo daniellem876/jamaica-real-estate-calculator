@@ -7,22 +7,12 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="wrap">
+<header class="hero"><div class="wrap">
   <a class="back" href="index.html">&larr; All calculators</a>
   <h1>Rental Yield</h1>
   <p class="sub">What a property earns as a rental, before and after expenses.</p>
-  <div class="about">
-    <h2>What this calculates</h2>
-    <p>Whether a property makes sense as a rental investment. <b>Gross yield</b> is the annual rent as a percentage of the price. <b>Net yield</b> is the same after running expenses and empty periods — the more honest number for comparing properties. <b>Monthly cash flow</b> is what is left in your pocket each month after expenses and any mortgage payment; negative cash flow means you top up the mortgage from your own income while the property (hopefully) gains value.</p>
-    <h2>What the fields mean</h2>
-    <ul>
-      <li><b>Purchase price</b> — what you paid, or would pay, for the property, in Jamaican dollars.</li>
-      <li><b>Monthly rent</b> — the rent you charge, or expect to charge, per month.</li>
-      <li><b>Monthly expenses</b> — everything it costs to own the property each month: strata/maintenance fees, property tax, insurance, repairs, and management if you use an agent.</li>
-      <li><b>Vacancy</b> — the share of the year you expect the property to sit empty between tenants. 5% is about 2.5 weeks a year; use more for short-term rentals.</li>
-      <li><b>Monthly mortgage payment</b> — your loan payment if you financed the purchase. Enter 0 if you bought with cash. You can get this figure from the Mortgage + NHT calculator.</li>
-    </ul>
-  </div>
+</div></header>
+<div class="wrap">
   <div class="card">
     <div class="grid">
       <div><label>Purchase price (J$)</label><input id="r-price" type="number" value="20000000" min="0"></div>
@@ -33,6 +23,18 @@
     </div>
     <div class="results" id="r-results"></div>
     <p class="note">Gross yield is annual rent divided by price. Net yield subtracts expenses and vacancy. Cash flow subtracts the mortgage payment as well.</p>
+  </div>
+  <div class="about">
+    <h2>How to read your results</h2>
+    <p>Whether a property makes sense as a rental investment. <b>Gross yield</b> is the annual rent as a percentage of the price. <b>Net yield</b> is the same after running expenses and empty periods — the more honest number for comparing properties. <b>Monthly cash flow</b> is what is left in your pocket each month after expenses and any mortgage payment; negative cash flow means you top up the mortgage from your own income while the property (hopefully) gains value.</p>
+    <h2>What the fields mean</h2>
+    <ul>
+      <li><b>Purchase price</b> — what you paid, or would pay, for the property, in Jamaican dollars.</li>
+      <li><b>Monthly rent</b> — the rent you charge, or expect to charge, per month.</li>
+      <li><b>Monthly expenses</b> — everything it costs to own the property each month: strata/maintenance fees, property tax, insurance, repairs, and management if you use an agent.</li>
+      <li><b>Vacancy</b> — the share of the year you expect the property to sit empty between tenants. 5% is about 2.5 weeks a year; use more for short-term rentals.</li>
+      <li><b>Monthly mortgage payment</b> — your loan payment if you financed the purchase. Enter 0 if you bought with cash. You can get this figure from the Mortgage + NHT calculator.</li>
+    </ul>
   </div>
   <footer>Estimates only — not financial or legal advice.</footer>
 </div>

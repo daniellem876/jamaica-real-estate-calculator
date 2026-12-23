@@ -7,23 +7,12 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="wrap">
+<header class="hero"><div class="wrap">
   <a class="back" href="index.html">&larr; All calculators</a>
   <h1>Affordability</h1>
   <p class="sub">The most you could spend on a property, based on your income and deposit.</p>
-  <div class="about">
-    <h2>What this calculates</h2>
-    <p>The highest property price you can reasonably afford. It works backwards from your income: first it finds the largest monthly mortgage payment that fits the share of income you set, then the largest loan that payment supports at your rate and term, then adds your deposit to give a maximum purchase price. Use it to set your search budget before house-hunting.</p>
-    <h2>What the fields mean</h2>
-    <ul>
-      <li><b>Monthly gross income</b> — your total pay per month before tax and deductions. If buying with a partner, add both incomes.</li>
-      <li><b>Other monthly loan payments</b> — car loans, credit cards, and other debts you pay each month. Lenders count these against what you can afford, so they reduce your mortgage room.</li>
-      <li><b>Deposit saved</b> — cash you have set aside for the down payment. Remember you also need closing costs on top of this — see the Closing Costs calculator.</li>
-      <li><b>Interest rate</b> — the annual mortgage rate you expect to be quoted. A lower rate (for example through NHT) lets the same payment support a bigger loan.</li>
-      <li><b>Term</b> — repayment period in years. A longer term increases the loan you can carry but costs more interest overall.</li>
-      <li><b>Max share of income for housing</b> — the percentage of gross income you are willing to put toward the mortgage. 35% is a common rule of thumb; some Jamaican lenders allow up to 50% for all loan payments combined.</li>
-    </ul>
-  </div>
+</div></header>
+<div class="wrap">
   <div class="card">
     <div class="grid">
       <div><label>Monthly gross income (J$)</label><input id="a-income" type="number" value="400000" min="0"></div>
@@ -35,6 +24,19 @@
     </div>
     <div class="results" id="a-results"></div>
     <p class="note">A planning estimate only. Lenders set their own qualifying rules — JN Bank's published calculator, for example, allows up to 50% of gross income for loan payments.</p>
+  </div>
+  <div class="about">
+    <h2>How to read your results</h2>
+    <p>The highest property price you can reasonably afford. It works backwards from your income: first it finds the largest monthly mortgage payment that fits the share of income you set, then the largest loan that payment supports at your rate and term, then adds your deposit to give a maximum purchase price. Use it to set your search budget before house-hunting.</p>
+    <h2>What the fields mean</h2>
+    <ul>
+      <li><b>Monthly gross income</b> — your total pay per month before tax and deductions. If buying with a partner, add both incomes.</li>
+      <li><b>Other monthly loan payments</b> — car loans, credit cards, and other debts you pay each month. Lenders count these against what you can afford, so they reduce your mortgage room.</li>
+      <li><b>Deposit saved</b> — cash you have set aside for the down payment. Remember you also need closing costs on top of this — see the Closing Costs calculator.</li>
+      <li><b>Interest rate</b> — the annual mortgage rate you expect to be quoted. A lower rate (for example through NHT) lets the same payment support a bigger loan.</li>
+      <li><b>Term</b> — repayment period in years. A longer term increases the loan you can carry but costs more interest overall.</li>
+      <li><b>Max share of income for housing</b> — the percentage of gross income you are willing to put toward the mortgage. 35% is a common rule of thumb; some Jamaican lenders allow up to 50% for all loan payments combined.</li>
+    </ul>
   </div>
   <footer>Estimates only — not financial or legal advice.</footer>
 </div>

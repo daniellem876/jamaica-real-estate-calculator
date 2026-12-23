@@ -7,22 +7,12 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="wrap">
+<header class="hero"><div class="wrap">
   <a class="back" href="index.html">&larr; All calculators</a>
   <h1>Closing Costs</h1>
   <p class="sub">What the buyer and seller each pay when property changes hands in Jamaica.</p>
-  <div class="about">
-    <h2>What this calculates</h2>
-    <p>The one-time costs of completing a property sale in Jamaica, beyond the price itself — government taxes and fees plus your attorney's fee. For buyers it shows the total cash you need at closing (deposit plus costs). For sellers it shows your net proceeds before paying off any existing mortgage. Budget roughly 4–8% of the price on the buyer side, and about 5% on the seller side.</p>
-    <h2>What the fields mean</h2>
-    <ul>
-      <li><b>Sale price</b> — the agreed price of the property, in Jamaican dollars. Most closing costs are calculated as a percentage of this.</li>
-      <li><b>I am the</b> — whether you are buying or selling. The two sides pay different costs: the seller pays the 2% transfer tax, while stamp duty and the registration fee are split equally by custom.</li>
-      <li><b>Attorney fee</b> — your lawyer's fee as a percentage of the price. Typically 2–3% in Jamaica, with 15% GCT added on top. Each side pays its own attorney. Agree the exact fee with your lawyer before you start.</li>
-      <li><b>Deposit</b> — the percentage of the price paid when the Agreement for Sale is signed. 10% is customary in Jamaica (the legal minimum implied by the Transfer Tax Act is 7.5%).</li>
-    </ul>
-    <p style="margin-top:12px">Not included: mortgage commitment and registration fees, valuation, and survey costs, which apply when you finance the purchase.</p>
-  </div>
+</div></header>
+<div class="wrap">
   <div class="card">
     <div class="grid">
       <div><label>Sale price (J$)</label><input id="c-price" type="number" value="20000000" min="0"></div>
@@ -33,6 +23,18 @@
     </div>
     <div class="results" id="c-results"></div>
     <p class="note">Standard Jamaica costs: transfer tax 2% (seller), stamp duty flat J$5,000 shared equally, National Land Agency registration 0.5% shared equally, each side pays its own attorney. Mortgage fees, valuation, and survey are extra. The split is custom and can be negotiated.</p>
+  </div>
+  <div class="about">
+    <h2>How to read your results</h2>
+    <p>The one-time costs of completing a property sale in Jamaica, beyond the price itself — government taxes and fees plus your attorney's fee. For buyers it shows the total cash you need at closing (deposit plus costs). For sellers it shows your net proceeds before paying off any existing mortgage. Budget roughly 4–8% of the price on the buyer side, and about 5% on the seller side.</p>
+    <h2>What the fields mean</h2>
+    <ul>
+      <li><b>Sale price</b> — the agreed price of the property, in Jamaican dollars. Most closing costs are calculated as a percentage of this.</li>
+      <li><b>I am the</b> — whether you are buying or selling. The two sides pay different costs: the seller pays the 2% transfer tax, while stamp duty and the registration fee are split equally by custom.</li>
+      <li><b>Attorney fee</b> — your lawyer's fee as a percentage of the price. Typically 2–3% in Jamaica, with 15% GCT added on top. Each side pays its own attorney. Agree the exact fee with your lawyer before you start.</li>
+      <li><b>Deposit</b> — the percentage of the price paid when the Agreement for Sale is signed. 10% is customary in Jamaica (the legal minimum implied by the Transfer Tax Act is 7.5%).</li>
+    </ul>
+    <p style="margin-top:12px">Not included: mortgage commitment and registration fees, valuation, and survey costs, which apply when you finance the purchase.</p>
   </div>
   <footer>Estimates only — not financial or legal advice.</footer>
 </div>
